@@ -153,3 +153,5 @@ This redesign ensures that every deployment is **smooth**, **repeatable**, and *
 ---
 
 📌 *This case study demonstrates real-world DevOps problem-solving using Docker, CI/CD, and cloud deployment best practices.*
+
+Thnaks!
